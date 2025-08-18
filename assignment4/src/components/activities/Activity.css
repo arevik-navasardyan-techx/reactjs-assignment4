@@ -1,0 +1,52 @@
+.green-act {
+  align-items: center;
+  background-color: var(--green-light);
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 16px;
+  width: 100%;
+}
+
+.blue-act {
+  align-items: center;
+  background-color: var(--blue-light);
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 16px;
+  width: 100%;
+}
+
+.butIcon {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.blue-act svg {
+  stroke: var(--blue);
+}
+
+.green-act svg {
+  stroke: var(--green);
+}
+
+p {
+  color: var(--text-dark);
+  font-size: 16px;
+  font-weight: 600;
+  margin-right: 10px;
+}
+
+.small-text {
+  align-items: center;
+  color: var(--text-gray);
+  display: flex;
+  font-size: 12px;
+}
+
+.small-text svg {
+  margin-right: 5px;
+  stroke: var(--text-gray);
+}
